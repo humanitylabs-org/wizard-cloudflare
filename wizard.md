@@ -6,7 +6,7 @@ type: external
 category: system
 version: 1.4.6
 summary: "Sign in to Cloudflare once; your Wizard publishes sites, stores backups and manages domains."
-license: GPL-3.0-only
+license: MIT
 source: https://github.com/oscarhenrycollins/wizard-cloudflare
 runtime:
   kind: runtipi
